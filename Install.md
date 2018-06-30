@@ -22,7 +22,7 @@ For this method of applying the Gitter Inspired Dark style, you will first need 
 * [Safari](http://sobolev.us/stylish/)
 * [Firefox Mobile](https://addons.mozilla.org/en-US/firefox/addon/2108/)
 
-The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Userstyles Inspired Dark`. Manual installation is also possible, as described below.
+The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Gitter Inspired Dark`. Manual installation is also possible, as described below.
 
 # Automatic installation from userstyles.org
 
@@ -127,13 +127,13 @@ Manual installation varies between browsers as described below.
       @-moz-document domain("userstyles.org") {
       ```
 
-  * This will leave the comment at the top `/*! Name    : Userstyles Inspired Dark...` of the style.
+  * This will leave the comment at the top `/*! Name    : Gitter Inspired Dark...` of the style.
   * Now remove the closing bracket `}` from the end of the file.
 * In the browser, open the User Styles option page.
   * Click on the Stylish icon, then choose "Manage installed styles".
   * Or, open the browser options, find the Extensions page ("More Tools" &gt; "Extensions" in Chrome) and choose Stylish options.
 * Click on the "Write new style" button:
-  * Name the Style, "Userstyles Inspired Dark" or whatever you desire.
+  * Name the Style, "Gitter Inspired Dark" or whatever you desire.
   * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the defaultthen paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space next to the Style Name.
   * Now you'll need to update the "Applies to" section:
     * Select "URLs on the domain", then enter the following into the input next to it.
