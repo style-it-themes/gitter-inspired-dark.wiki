@@ -1,8 +1,9 @@
-Sections: [Stylus](#stylus) | [Stylish](#stylish) | [automatic](#automatic-installation-from-userstylesorg) | [manual ](#manual-installation) installation - [Firefox](#firefox) or [Webkit browsers](#chrome-and-modern-opera))
+Sections: [Stylus](#stylus) | [Freestyler](#freestyler) | [automatic](#automatic-installation-from-userstylesorg) | [manual ](#manual-installation) installation - [Firefox](#firefox) or [Webkit browsers](#chrome-and-modern-opera))
 
 # Stylus
 
 This addon is a fork of Stylish before it became part of SimilarWeb in Jan 2017 (see [issue #455](https://github.com/StylishThemes/GitHub-Dark/issues/455)).
+> Support for stylish was removed due to data collection, (see [issue #683](https://github.com/StylishThemes/GitHub-Dark/issues/683)).
 
 At this time it is only available for Chrome:
 
@@ -10,19 +11,17 @@ At this time it is only available for Chrome:
 * [Chrome](https://chrome.google.com/webstore/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne)
 * [Opera](https://addons.opera.com/en-gb/extensions/details/stylus/)
 
-Since it is a fork, it interacts with userstyles.org exactly as it did before.
+Since it is a fork, it interacts with userstyles.org in same manner as before.
 
-# Stylish
+# Freestyler
 
-For this method of applying the Gitter Inspired Dark style, you will first need the Stylish browser extension/addon. It is available for:
+For this method of applying the Gitter Inspired Dark style, you will first need the Freestyler browser extension/addon. It is available for:
 
-* [Firefox](https://addons.mozilla.org/en-US/firefox/addon/2108/)
-* [Chrome](https://chrome.google.com/extensions/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)
-* [Opera](https://addons.opera.com/en/extensions/details/stylish/)
-* [Safari](http://sobolev.us/stylish/)
-* [Firefox Mobile](https://addons.mozilla.org/en-US/firefox/addon/2108/)
+* [Firefox](https://freestyler.ws/download.php?browser=firefox)
+* [Opera](https://addons.opera.com/en/extensions/details/freestyler/)
+* [Safari](https://freestyler.ws/download.php?browser=safari)
 
-The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the 'S' button and searching for `Gitter Inspired Dark`. Manual installation is also possible, as described below.
+The style can usually be installed automatically from userstyles.org, with Safari possibly being an exception, where you install the Style by using the <kbd>S</kbd> button and searching for `Gitter Inspired Dark`. Manual installation is also possible, as described below.
 
 # Automatic installation from userstyles.org
 
@@ -94,9 +93,9 @@ Choose how code is to be wrapped
 -->
 ### Install or Update
 
-Click the "Install Style" (Stylus) or "Install with Stylish" button if installing for the first time.
+Click the <kbd>Install Style</kbd> (Stylus) button if installing for the first time.
 
-The button will change to "Style Installed" subsequent visits will display "Update Style" if the userstyle is already installed.
+The button will change to <kbd>Style Installed</kbd> subsequent visits will display <kbd>Update Style</kbd> if the userstyle is already installed.
 <!--
 Since userstyles.org was updated with a new layout, it appears to not remember these custom settings, so you will likely need to re-apply each customization manually.
 -->
@@ -106,40 +105,38 @@ Manual installation varies between browsers as described below.
 
 ### Firefox
 
-* In the browser, open the User Styles option page:
-  * Either click on the Stylish icon.
-  * Or, open the Firefox menu, click on Add-ons, then choose the "User Styles" tab.
-* The "Install From URLs..." button can be used:
-  * It installs the style directly from userstyles.org (using default settings).
-  * Enter `https://userstyles.org/styles/160316/gitter-inspired-dark`.
-* Or, use the "Write New Style" button to open a new window:
-  * Name the Style, "Gitter Inspired Dark" or whatever you desire.
-  * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
-  * Check for Errors, Preview or Save.
-  * Finally, open any Userstyles page and enjoy! Your corneas love you.
+#### In the browser, open the User Styles option page:
+ * Either click on the Stylish icon.
+ * Or, open the Firefox menu, click on Add-ons, then choose the "User Styles" tab.
+ * The <kbd>Install From URLs...</kbd> button can be used:
+   > It installs the style from userstyles.org website (using default settings).
+ * Enter `https://userstyles.org/styles/160316/gitter-inspired-dark`.
+ * Or, use the <kbd>Write New Style</kbd> button to open a new window:
+ * Name the Style, `Gitter Inspired Dark` or whatever you desire.
+ * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the default, then paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space below the Style Name.
+ * Check for Errors, Preview or Save.
+ * Finally, open any Userstyles page and enjoy! Your corneas love you.
 
 ### Chrome and modern Opera
 
-* Further style editing:
-  * Because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove all 3 instances from the CSS
+#### Further style editing:
+ * Because webkit does not use `@-moz-document`, if not already done in the editing step, you will need to remove all 3 instances from the CSS
 
       ```css
       @-moz-document domain("userstyles.org") {
       ```
-
-  * This will leave the comment at the top `/*! Name    : Gitter Inspired Dark...` of the style.
-  * Now remove the closing bracket `}` from the end of the file.
-* In the browser, open the User Styles option page.
-  * Click on the Stylish icon, then choose "Manage installed styles".
-  * Or, open the browser options, find the Extensions page ("More Tools" &gt; "Extensions" in Chrome) and choose Stylish options.
-* Click on the "Write new style" button:
-  * Name the Style, "Gitter Inspired Dark" or whatever you desire.
-  * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the defaultthen paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space next to the Style Name.
-  * Now you'll need to update the "Applies to" section:
-    * Select "URLs on the domain", then enter the following into the input next to it.
+ * This will leave the comment at the top `/*! Name    : Gitter Inspired Dark...` of the style.
+ * Now remove the closing bracket `}` from the end of the file.
+#### In the browser, open the User Styles option page.
+ * Click on the Stylus icon, then choose <kbd>Manage installed styles</kbd>.
+ * Or, open the browser options, find the Extensions page ("More Tools" &gt; "Extensions" in Chrome) and choose Stylish options.
+ * Click on the <kbd>Write new style</kbd> button:
+ * Name the Style, <kbd>Gitter Inspired Dark</kbd> or whatever you desire.
+ * Copy (<kbd>Ctrl</kbd>+<kbd>A</kbd> then <kbd>Ctrl</kbd>+<kbd>C</kbd>) the defaul, tthen paste (<kbd>Ctrl</kbd>+<kbd>V</kbd>) it into the space next to the Style Name.
+ * Now you'll need to update the `Applies to` section:
+    * Select `URLs on the domain`, then enter the following into the input next to it.
 
        ```js
        userstyles.org
        ```
-
-  * Finally, open any Userstyles page and enjoy! Your corneas love you.
+ * Finally, open any Userstyles page and enjoy! Your retinas love you.
