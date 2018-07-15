@@ -18,7 +18,7 @@ Both these methods support automatic updates.
 
 Go to https://userstyles.org/styles/160316/ to find the Gitter Inspired Dark  style.
 
-Or [direct install via UserCSS](https://cdn.rawgit.com/style-it-themes/gitter-inspired-dark/master/gitter-inspired-dark.user.css) Stylus/Freestyler users only.
+Or [direct install via UserCSS](https://cdn.rawgit.com/style-it-themes/gitter-inspired-dark/master/gitter-inspired-dark.user.css) Stylus users only.
 
 ### Install or Update
 
